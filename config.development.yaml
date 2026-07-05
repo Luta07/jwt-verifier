@@ -1,0 +1,4 @@
+port: 8770
+workers: 3
+log_level: error
+api_key: key-gukc4bs6g7
